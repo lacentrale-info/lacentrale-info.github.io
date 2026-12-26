@@ -1,0 +1,355 @@
+[
+{
+"nom": "Le Saker Francophone",
+"type": "rss",
+"url": "https://lesakerfrancophone.fr/?s={q}&feed=rss2"
+},
+{
+"nom": "Dedefensa",
+"type": "gnews",
+"hote": "dedefensa.org"
+},
+{
+"nom": "Anne-Laure Bonnel",
+"type": "youtube",
+"chaine": "UCl9gThimS6shp-na3p_-dsA"
+},
+{
+"nom": "Alexis Poulin (Le Monde Moderne)",
+"type": "youtube",
+"chaine": "UCA3dZqGawAvJO6Lexbj8EGg"
+},
+{
+"nom": "Le Monde Moderne",
+"type": "gnews",
+"hote": "lemondemoderne.media"
+},
+{
+"nom": "Alastair Crooke (Conflicts Forum)",
+"type": "substack",
+"url": "https://conflictsforum.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Simplicius",
+"type": "substack",
+"url": "https://simplicius76.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Andrew Korybko",
+"type": "substack",
+"url": "https://korybko.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Larry Johnson (Sonar21)",
+"type": "rss",
+"url": "https://sonar21.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Aurelien",
+"type": "substack",
+"url": "https://aurelien2022.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Euro-Synergies",
+"type": "gnews",
+"hote": "euro-synergies.hautetfort.com"
+},
+{
+"nom": "James Howard Kunstler",
+"type": "substack",
+"url": "https://kunstler.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Strategika",
+"type": "rss",
+"url": "https://strategika510.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Pierre-Antoine Plaquevent",
+"type": "substack",
+"url": "https://pierreantoineplaquevent.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Réseau Voltaire (Thierry Meyssan)",
+"type": "gnews",
+"hote": "voltairenet.org"
+},
+{
+"nom": "Alain Escada (Civitas International)",
+"type": "youtube",
+"chaine": "UC2QQRXdvgxwgxrlPx8BvkzQ"
+},
+{
+"nom": "Égalité et Réconciliation",
+"type": "gnews",
+"hote": "egaliteetreconciliation.fr"
+},
+{
+"nom": "Étienne Chouard",
+"type": "rss",
+"url": "https://www.chouard.org/?s={q}&feed=rss2"
+},
+{
+"nom": "Kairos",
+"type": "rss",
+"url": "https://www.kairospresse.be/?s={q}&feed=rss2"
+},
+{
+"nom": "Nexus",
+"type": "rss",
+"url": "https://www.nexus.fr/?s={q}&feed=rss2"
+},
+{
+"nom": "Pierre Chaillot (Décoder l'éco)",
+"type": "youtube",
+"chaine": "UCX6iYvJWGOQfGsFo2KSSm-w"
+},
+{
+"nom": "BonSens.org",
+"type": "rss",
+"url": "https://bonsens.info/?s={q}&feed=rss2"
+},
+{
+"nom": "L'ArchiPelle",
+"type": "youtube",
+"chaine": "UCOc43VE8KbZbwMX7fikucyw"
+},
+{
+"nom": "MAPS",
+"type": "gnews",
+"hote": "maps.org"
+},
+{
+"nom": "Psychedelic Science Review",
+"type": "rss",
+"url": "https://psychedelicreview.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Psychedelic Alpha",
+"type": "rss",
+"url": "https://psychedelicalpha.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Chacruna",
+"type": "rss",
+"url": "https://chacruna.net/?s={q}&feed=rss2"
+},
+{
+"nom": "Société Psychédélique Française (vidéos)",
+"type": "youtube",
+"chaine": "UCkhW5w_XFVXiPaJBn9-vGEg"
+},
+{
+"nom": "Beckley Foundation",
+"type": "rss",
+"url": "https://www.beckleyfoundation.org/?s={q}&feed=rss2"
+},
+{
+"nom": "Naomi Wolf",
+"type": "substack",
+"url": "https://naomiwolf.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "DailyClout (Naomi Wolf)",
+"type": "rss",
+"url": "https://dailyclout.io/?s={q}&feed=rss2"
+},
+{
+"nom": "Christine Cotton (archives)",
+"type": "ytrecherche",
+"termes": "Christine Cotton",
+"filtre": [
+"Cotton"
+]
+},
+{
+"nom": "Denis Agret",
+"type": "ytrecherche",
+"termes": "Denis Agret",
+"filtre": [
+"Agret"
+]
+},
+{
+"nom": "Olivier Demeulenaere",
+"type": "rss",
+"url": "https://olivierdemeulenaere.wordpress.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Liliane Held-Khawam",
+"type": "rss",
+"url": "https://lilianeheldkhawam.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Réseau International",
+"type": "rss",
+"url": "https://reseauinternational.net/?s={q}&feed=rss2"
+},
+{
+"nom": "Élucid",
+"type": "gnews",
+"hote": "elucid.media"
+},
+{
+"nom": "Les Crises",
+"type": "rss",
+"url": "https://www.les-crises.fr/?s={q}&feed=rss2"
+},
+{
+"nom": "CADTM",
+"type": "gnews",
+"hote": "cadtm.org"
+},
+{
+"nom": "Attac France",
+"type": "gnews",
+"hote": "france.attac.org"
+},
+{
+"nom": "Les Économistes atterrés",
+"type": "rss",
+"url": "https://atterres.org/?s={q}&feed=rss2"
+},
+{
+"nom": "Drop Site News",
+"type": "substack",
+"url": "https://www.dropsitenews.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Karl Zéro Absolu",
+"type": "youtube",
+"chaine": "UC3_jXg3lm3zN57N19Tek3VQ"
+},
+{
+"nom": "Acrimed",
+"type": "gnews",
+"hote": "acrimed.org"
+},
+{
+"nom": "Low-tech Lab",
+"type": "gnews",
+"hote": "lowtechlab.org"
+},
+{
+"nom": "Permaculture Design",
+"type": "rss",
+"url": "https://permaculturedesign.fr/?s={q}&feed=rss2"
+},
+{
+"nom": "Kaizen Magazine",
+"type": "rss",
+"url": "https://www.kaizen-magazine.com/?s={q}&feed=rss2"
+},
+{
+"nom": "L'Atelier Paysan",
+"type": "gnews",
+"hote": "latelierpaysan.org"
+},
+{
+"nom": "Romuald Leterrier",
+"type": "ytrecherche",
+"termes": "Romuald Leterrier",
+"filtre": [
+"Leterrier"
+]
+},
+{
+"nom": "Jocelin Morisson",
+"type": "ytrecherche",
+"termes": "Jocelin Morisson",
+"filtre": [
+"Morisson"
+]
+},
+{
+"nom": "Stéphane Allix",
+"type": "ytrecherche",
+"termes": "Stéphane Allix",
+"filtre": [
+"Allix"
+]
+},
+{
+"nom": "Natives (revue des peuples racines)",
+"type": "rss",
+"url": "https://www.revue-natives.com/?s={q}&feed=rss2"
+},
+{
+"nom": "Jocelin Morisson (blog)",
+"type": "rss",
+"url": "https://www.jocelinmorisson.fr/?s={q}&feed=rss2"
+},
+{
+"nom": "INREES · Inexploré",
+"type": "ytrecherche",
+"termes": "INREES Inexploré",
+"filtre": [
+"INREES",
+"Inexploré"
+]
+},
+{
+"nom": "Corine Sombrun",
+"type": "ytrecherche",
+"termes": "Corine Sombrun chamanisme",
+"filtre": [
+"Sombrun"
+]
+},
+{
+"nom": "Laurent Huguelit",
+"type": "ytrecherche",
+"termes": "Laurent Huguelit chamanisme",
+"filtre": [
+"Huguelit"
+]
+},
+{
+"nom": "OffGuardian",
+"type": "rss",
+"url": "https://off-guardian.org/?s={q}&feed=rss2"
+},
+{
+"nom": "Andrei Martyanov (Smoothiex12)",
+"type": "rss",
+"url": "https://smoothiex12.blogspot.com/feeds/posts/default?q={q}&max-results=12"
+},
+{
+"nom": "geopoliticsprime.substack.com",
+"type": "substack",
+"url": "https://geopoliticsprime.substack.com/api/v1/archive?sort=new&search={q}&limit=12"
+},
+{
+"nom": "Arrêt sur Info",
+"type": "rss",
+"url": "https://arretsurinfo.ch/?s={q}&feed=rss2"
+},
+{
+"nom": "CHRONIK.be",
+"type": "rss",
+"url": "https://www.chronik.be/?s={q}&feed=rss2"
+},
+{
+"nom": "Investig'Action (Michel Collon)",
+"type": "rss",
+"url": "https://investigaction.net/?s={q}&feed=rss2"
+},
+{
+"nom": "BAM News",
+"type": "gnews",
+"hote": "bam.news"
+},
+{
+"nom": "GNSA (défense des arbres)",
+"type": "ytrecherche",
+"termes": "Groupe National de Surveillance des Arbres",
+"filtre": [
+"Arbres"
+]
+},
+{
+"nom": "Canopée (forêts vivantes)",
+"type": "gnews",
+"hote": "canopee.ong"
+}
+]
