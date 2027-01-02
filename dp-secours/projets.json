@@ -1,0 +1,963 @@
+[
+ {
+  "id": "eolien-beon",
+  "type": "eol",
+  "lat": 47.947,
+  "lng": 3.316,
+  "etage": "Région",
+  "titre": "Parc éolien JPee de Béon (Yonne, 3 éoliennes de 180 à 200 m)",
+  "ou": "Yonne, France · commune de Béon, près de Joigny · position approximative (centre de la commune)",
+  "ouverte": false,
+  "statut": {
+   "t": "Autorisé par la cour administrative d'appel de Lyon le 16 mai 2024, malgré le refus du préfet — prescriptions fixées le 30 septembre 2024",
+   "j": null,
+   "unite": "État du chantier et recours éventuels depuis 2024 : non trouvés, à vérifier auprès de l'association"
+  },
+  "faits": [
+   "Projet de JPee (société Béon Énergie) : trois éoliennes de 180, 190 et 200 m de haut, 12,6 MW au total",
+   "Selon Sites & Monuments, les habitants ont découvert en octobre 2020 que les baux avaient été signés dès août 2017, et ont voté majoritairement contre lors d'une consultation de la mairie",
+   "Enquête publique du 9 avril au 12 mai 2022 : 924 avis déposés, dont 93,6 % contre ; la commission d'enquête rend un avis défavorable (Sites & Monuments)",
+   "Le 29 novembre 2022, le préfet de l'Yonne refuse l'autorisation",
+   "Le 16 mai 2024, la cour administrative d'appel de Lyon annule ce refus et accorde elle-même l'autorisation environnementale",
+   "Le site est en zone karstique (sous-sol calcaire creusé de cavités), dans le périmètre de protection éloignée d'un captage d'eau (avis de l'Autorité environnementale, octobre 2021)",
+   "Le secteur est labellisé Pays d'art et d'histoire ; les opposants craignent pour les vues depuis l'église de Béon, le château du Feÿ et Joigny",
+   "À côté, à La Celle-Saint-Cyr, un projet Valeco de trois éoliennes en forêt a été soumis à enquête publique jusqu'au 13 mai 2024 ; issue non trouvée",
+   "L'association Villes et Villages en Campagne (VEVEC), basée à Béon, s'était jointe à la procédure aux côtés du préfet"
+  ],
+  "src": "Préfecture de l'Yonne (mise à jour du 4 octobre 2024) ; Sites & Monuments ; Mission régionale d'autorité environnementale (avis du 5 octobre 2021) ; site du projet JPee ; ECEP51 (23 avril 2024)",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Contacter l'association VEVEC pour connaître l'état actuel du dossier",
+   "Vérifier à la mairie de Béon si les travaux ont commencé",
+   "Demander le contrôle du respect des prescriptions du 30 septembre 2024",
+   "Demander que l'avis des habitants et de la commission d'enquête pèse réellement dans la décision"
+  ],
+  "pays": "France"
+ },
+ {
+  "id": "bruxelles-73-espaces-verts",
+  "type": "bet",
+  "lat": 50.846,
+  "lng": 4.357,
+  "etage": "Région",
+  "titre": "73 espaces verts menacés de béton en Région bruxelloise (friche Josaphat, Chant des Cailles…)",
+  "ou": "Région de Bruxelles-Capitale, Belgique · 73 sites dispersés · position centrale indicative",
+  "ouverte": true,
+  "statut": {
+   "t": "Le tribunal a ordonné le 29 octobre 2025 de suspendre l'urbanisation des terrains naturels de plus de 0,5 ha jusqu'au nouveau PRAS ; le gouvernement bruxellois a demandé à ses administrations de continuer à traiter les permis",
+   "j": null,
+   "unite": "Révision du PRAS (plan régional d'affectation du sol) en cours depuis 2021, nouveau plan annoncé pour 2029 ; les collectifs préparent un « PRAS citoyen »"
+  },
+  "faits": [
+   "Une étude exploratoire recense 73 espaces verts urbains menacés en Région bruxelloise, dont des friches (RTBF) ; selon Occupons le Terrain, elle a été menée avec We Are Nature, la VUB et le VITO, et 92 % de ces sites jouent un rôle clé face au changement climatique (absorption des pluies, fraîcheur, accès à la nature)",
+   "Bruxelles a perdu environ 14 % de ses espaces verts entre 2003 et 2016 (Greenpeace, manifeste de 27 collectifs)",
+   "Le 29 octobre 2025, saisi par l'ASBL We Are Nature.Brussels, le tribunal de première instance francophone de Bruxelles a ordonné à la Région de suspendre l'urbanisation et l'imperméabilisation des terrains non bâtis de plus de 0,5 hectare jusqu'à l'adoption du PRAS",
+   "Une circulaire du gouvernement bruxellois (8 avril) a pourtant demandé aux administrations de continuer à traiter les demandes de permis, sans moratoire général : les associations dénoncent un non-respect du jugement",
+   "Le PRAS est en révision depuis 2021 et son évaluation environnementale obligatoire n'a jamais été menée ; le prochain plan est annoncé pour 2029",
+   "Des collectifs défendent leurs sites (friche Josaphat, Chant des Cailles et d'autres) et préparent un « PRAS citoyen » (Occupons le Terrain)"
+  ],
+  "src": "RTBF (étude des 73 espaces verts) ; Occupons le Terrain (décembre 2026) ; L'Avenir et La DH (3 novembre 2025, jugement du 29 octobre 2025) ; BX1 ; La Libre (13 juin 2026) ; Greenpeace Belgique",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Respecter le jugement du 29 octobre 2025 : aucun permis sur les terrains naturels de plus de 0,5 ha avant le nouveau PRAS",
+   "Publier la liste et la carte des 73 espaces verts menacés",
+   "Mener enfin l'évaluation environnementale du PRAS et y associer les habitants (« PRAS citoyen »)",
+   "Protéger durablement les sites qui rafraîchissent la ville et absorbent les pluies"
+  ],
+  "pays": "Belgique"
+ },
+ {
+  "id": "notre-dame-vitraux",
+  "type": "pat",
+  "lat": 48.853,
+  "lng": 2.3499,
+  "etage": "Pays",
+  "titre": "Remplacement des vitraux de Viollet-le-Duc à Notre-Dame de Paris",
+  "ou": "Paris, France · cathédrale Notre-Dame, chapelles du bas-côté sud",
+  "ouverte": true,
+  "statut": {
+   "t": "Nouveaux vitraux de Claire Tabouret en place ; le tribunal administratif de Paris a refusé de suspendre les travaux le 19 mai 2026, le recours sur le fond reste ouvert",
+   "j": null,
+   "unite": "Pétition « Conservons à Notre-Dame les vitraux de Viollet-le-Duc » (La Tribune de l'Art, environ 340 000 signatures en mai 2026) ; nouvelle pétition annoncée pour leur retour"
+  },
+  "faits": [
+   "Six vitraux du XIXe siècle conçus par Viollet-le-Duc, épargnés par l'incendie de 2019, sont remplacés par six créations contemporaines de Claire Tabouret, choisie en décembre 2024 après un appel à projets de l'État et du diocèse de Paris",
+   "La Commission nationale du patrimoine et de l'architecture s'était opposée au retrait des vitraux d'origine, à l'unanimité, en 2024",
+   "La pétition lancée en décembre 2023 par Didier Rykner (La Tribune de l'Art), avec l'association Sites & Monuments, a réuni environ 340 000 signatures selon l'AFP (mai 2026)",
+   "Sites & Monuments et SOS Paris ont attaqué l'autorisation de travaux ; le 19 mai 2026, le tribunal administratif de Paris a rejeté leur demande de suspension",
+   "Selon Valeurs actuelles, les nouveaux vitraux ont été inaugurés en décembre 2026, le ministère de la Culture estime l'opération à près de 7 millions d'euros, et une nouvelle pétition de Denis Glénat demande le retour des vitraux d'origine et un examen par l'Assemblée nationale (non retrouvée par DP à ce jour)"
+  ],
+  "src": "La Tribune de l'Art ; change.org (pétition « Conservons à Notre-Dame de Paris les vitraux de Viollet-le-Duc ») ; Aleteia (20 mai 2026) ; Actu-Juridique ; RCF ; Valeurs actuelles, relayé par Réactions (décembre 2026)",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Remettre en place les vitraux de Viollet-le-Duc, conservés, dans leurs baies d'origine",
+   "Rendre obligatoire l'avis conforme de la Commission nationale du patrimoine avant de retirer un élément d'origine d'un monument classé",
+   "Publier le coût complet de l'opération"
+  ],
+  "pays": "France"
+ },
+ {
+  "id": "eolien-renner-clavier",
+  "type": "eol",
+  "lat": 50.395,
+  "lng": 5.32,
+  "etage": "Région",
+  "titre": "Parc éolien Renner Energies le long de la N63 à Clavier (4 éoliennes)",
+  "ou": "Province de Liège, Belgique · Condroz, le long de la N63 entre Ochain et Clavier-Station, au nord de Bois-et-Borsu (rue du Vicinal, rue des Condruzes, rue du Frêne) · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Autorisé en recours par le Gouvernement wallon, malgré le refus de la Région en juillet — avis affiché par la commune depuis le 16 décembre 2026",
+   "j": null,
+   "unite": "Recours en annulation possible au Conseil d'État pendant 60 jours à partir du 16 décembre 2026, soit jusque vers la mi-février 2027 (date exacte à faire confirmer par un avocat)"
+  },
+  "faits": [
+   "Projet de Renner Energies Belgium (ex-Windvision, siège à Louvain) : quatre éoliennes jusqu'à 250 m de haut en bout de pale, une sous-station, des câbles souterrains, des chemins d'accès et des aires de montage",
+   "Enquête publique en février 2026 ; en avril, le collège communal de Clavier rend un avis négatif, surtout à cause de l'impact sur le paysage",
+   "Le 8 juillet 2026, les fonctionnaires technique et délégué de la Région wallonne refusent le permis unique",
+   "Renner Energies introduit un recours auprès du Gouvernement wallon ; le CESE Wallonie rend un avis sur ce recours en septembre 2026",
+   "Le Gouvernement wallon déclare le recours recevable, annule le refus et autorise le parc ; la commune affiche la décision le 11 décembre 2026, affichage effectif à partir du 16 décembre",
+   "Le dossier peut être consulté à l'administration communale de Clavier, service urbanisme : du lundi au mercredi de 9 h à 12 h, le vendredi de 15 h à 18 h",
+   "Recours possible au Conseil d'État, par requête écrite signée par l'intéressé ou par un avocat, pour toute personne qui justifie d'un intérêt ; le Conseil d'État juge la légalité de la décision (forme, excès de pouvoir), pas l'opportunité du projet",
+   "Ce n'est pas le premier projet éolien contesté autour de Bois-et-Borsu : plusieurs projets voisins ont été refusés ces dernières années, et les riverains s'étaient déjà fortement mobilisés (L'Avenir, La DH)"
+  ],
+  "src": "Avis de la commune de Clavier du 11 décembre 2026 (affiché le 16 décembre ; photo partagée dans le groupe Facebook « T'es un vrai claviérois si… ») ; L'Avenir (16 février et 16 juillet 2026) ; La DH (4 avril 2026) ; CESE Wallonie (septembre 2026)",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Consulter la décision et le dossier à l'administration communale de Clavier pendant l'affichage",
+   "Évaluer avec un avocat un recours en annulation au Conseil d'État dans les 60 jours (jusque vers la mi-février 2027)",
+   "Demander à la commune, qui avait rendu un avis négatif, si elle introduit elle-même un recours",
+   "Demander un cadre éolien wallon clair avant toute nouvelle autorisation dans le Condroz"
+  ],
+  "pays": "Belgique"
+ },
+ {
+  "id": "eolien-barry-vezon",
+  "type": "eol",
+  "lat": 50.58,
+  "lng": 3.522,
+  "etage": "Région",
+  "titre": "Parc éolien CCB-Ipalle de Barry-Vezon (Tournai, 7 éoliennes de 230 m)",
+  "ou": "Hainaut, Belgique · entre Barry et Vezon (Tournai), dans et autour du bois de Barry, près de la carrière · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Recours au Conseil d'État du Comité des villages entre Bois et Plaine (novembre 2026), soutenu par la Ville de Tournai",
+   "j": null,
+   "unite": "Procédure en cours ; aucune date d'audience connue"
+  },
+  "faits": [
+   "Promoteurs : la cimenterie CCB de Gaurain (60 %) et l'intercommunale Ipalle (40 %) ; 8 éoliennes demandées, de 230 m de haut",
+   "Enquête publique : 59 remarques et une pétition de 398 signatures ; la Ville de Tournai a rendu un avis « fortement réservé » (janvier 2026)",
+   "Mars 2026 : permis unique partiel, 4 éoliennes autorisées sur 8 ; CCB et Ipalle font recours",
+   "11 août 2026 : les fonctionnaires instructeurs recommandent le refus total (avis négatifs, dont celui du DNF sur la biodiversité et les espèces protégées)",
+   "Septembre 2026 : le ministre François Desquesnes autorise quand même 7 éoliennes sur 8 ; le site est dans un périmètre d'intérêt paysager",
+   "Novembre 2026 : le Comité des villages entre Bois et Plaine saisit le Conseil d'État ; la Ville de Tournai a annoncé qu'elle se joindrait à la procédure",
+   "Selon des habitants, le Grand Tournai compte déjà 24 éoliennes construites, plus 3 en construction à Rumillies (Storm, permis de 2023) : chiffres de la Ville cités par des riverains, à vérifier",
+   "Précédent en France : à Melgven (Finistère), la Cour de cassation a rendu définitive le 10 décembre 2026 la condamnation du promoteur du parc de Kergleuziou à indemniser 13 riverains (environ 730 000 euros au total) pour les nuisances et la perte de valeur de leurs maisons, même sans mise en vente. En Belgique, les troubles anormaux de voisinage relèvent du Code civil (article 3.101) : à examiner avec un avocat"
+  ],
+  "src": "La DH (19 mars, 10 septembre, 28 octobre et 6 novembre 2026) ; L'Avenir (6 novembre 2026) ; Parlement de Wallonie, question écrite n° 1185 sur Rumillies (réponse du 17 avril 2026) ; Le Télégramme (18 décembre 2026), Melgven",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Belgique"
+ },
+ {
+  "id": "parking-chu-bruyeres",
+  "type": "park",
+  "lat": 50.6236,
+  "lng": 5.6372,
+  "etage": "Commune",
+  "titre": "Nouveau parking de 92 places au CHU Notre-Dame des Bruyères (Liège)",
+  "ou": "Liège, Belgique · CHU Notre-Dame des Bruyères, rue de Gaillarmont 600, 4032 Chênée, nord du site",
+  "ouverte": true,
+  "statut": {
+   "t": "Enquête publique en cours (permis unique modificatif, Ville de Liège)",
+   "j": null,
+   "unite": "Réclamations jusqu'au vendredi 18 décembre 2026 à 11 h (par courrier : posté au plus tard le jeudi 17)"
+  },
+  "faits": [
+   "Le CHU de Liège dépose pour la troisième fois une demande pour étendre les parkings du site Notre-Dame des Bruyères : il tiendrait compte « seulement partiellement » des remarques faites en 2022 et en 2024",
+   "Demande de permis unique modificatif : 92 places au nord du site, nouveaux accès et abattage d'arbres",
+   "15 arbres abattus, dont 11 en bon état selon l'étude d'incidences ; 16 jeunes tilleuls annoncés en compensation",
+   "Près de 2 500 m² d'espaces verts touchés : la moitié deviendrait voirie et cheminements, l'autre moitié dalles engazonnées",
+   "Les opposants ne contestent pas l'hôpital, seulement ce parking : un besoin jamais chiffré, des données anciennes, un carrefour jugé dangereux ; le site est desservi par les bus 24, 29 et 38",
+   "Réclamations par e-mail : enquete.urbanisme@liege.be ; par courrier : Service des Permis d'urbanisme, La Batte 10 (4e étage), 4000 Liège ; référence du dossier U/93758D-PU/2/128",
+   "Une seule réclamation par personne : par e-mail, par courrier ou par le formulaire d'Occupons le Terrain, pas plusieurs"
+  ],
+  "src": "Occupons le Terrain, « Liège – Construction d'un parking au CHU ND des Bruyères : un projet qui pose trop de questions » (12 décembre 2026), d'après le dossier d'enquête publique",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Je m'oppose à la demande de permis unique modificatif du CHU de Liège pour 92 places de parking au nord du site Notre-Dame des Bruyères",
+   "Le besoin de places n'est pas chiffré et repose sur des données anciennes : je demande une étude de mobilité à jour, qui tienne compte des bus 24, 29 et 38",
+   "L'abattage de 15 arbres, dont 11 en bon état, n'est pas justifié ; une compensation par de jeunes plants ne remplace pas des arbres adultes",
+   "Près de 2 500 m² d'espaces verts seraient perdus ou rendus en partie imperméables, ce qui aggrave le ruissellement",
+   "Le nouveau carrefour d'accès est jugé dangereux et son aménagement n'est pas prévu",
+   "Je demande que mes remarques figurent au procès-verbal de clôture de l'enquête publique et d'être informé(e) de la décision"
+  ],
+  "pays": "Belgique",
+  "lettre": {
+   "objet": "Enquête publique – permis unique modificatif du CHU de Liège, parking au site Notre-Dame des Bruyères (réf. U/93758D-PU/2/128) : réclamation",
+   "intro": "Dans le cadre de l'enquête publique relative à la demande de permis unique modificatif introduite par le CHU de Liège pour l'extension des parkings du site Notre-Dame des Bruyères (rue de Gaillarmont 600), je vous fais part de mes observations :",
+   "demande": "Pour ces raisons, je vous demande de refuser ce permis. Je vous remercie de joindre la présente réclamation au dossier.",
+   "note": "À envoyer AVANT le vendredi 18 décembre 2026 à 11 h, par e-mail à enquete.urbanisme@liege.be, ou par courrier posté au plus tard le 17 décembre au Service des Permis d'urbanisme, La Batte 10 (4e étage), 4000 Liège, en rappelant la référence U/93758D-PU/2/128. Indiquez vos nom, prénom et adresse, sinon la réclamation peut être écartée. Une seule réclamation par personne."
+  }
+ },
+ {
+  "id": "eolien-storm-evrehailles",
+  "type": "eol",
+  "lat": 50.312,
+  "lng": 4.913,
+  "etage": "Région",
+  "titre": "Parc éolien STORM 97 sur le plateau d'Évrehailles (Yvoir)",
+  "ou": "Namur, Belgique · plateau agricole au sud d'Évrehailles (Yvoir), près de Poilvache et de la vallée de la Meuse · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Enquête publique close le 21 décembre 2026 dans les 5 communes",
+   "j": null,
+   "unite": "Prochaine étape : avis des communes puis décision des fonctionnaires régionaux sur le permis unique"
+  },
+  "faits": [
+   "Demande de permis unique de la société STORM 97 pour 5 éoliennes au sud du village d'Évrehailles",
+   "Hauteur annoncée par Storm : 176,5 m en bout de pale, rotor de 133 m ; skeyes a rendu un avis favorable pour des machines de 177 m",
+   "La forteresse de Poilvache, site classé, est à environ 1,5 à 2 km ; 6 éoliennes Luminus tournent déjà à Yvoir-Dinant, à environ 3 km à l'est",
+   "Le collectif « Horizon Libre Yvoir » invoque le patrimoine et les paysages de la Meuse, la biodiversité, le sol karstique et les eaux souterraines (captage de la Brasserie du Bocq), le tourisme, et 119 éoliennes construites ou en projet dans un rayon de 13 km (chiffres du collectif)",
+   "Réclamations par e-mail : urbanisme@yvoir.be, cadredevie@assesse.be, urbanisme@anhee.be, urbanisme@onhaye.be, service.urbanisme@dinant.be",
+   "Par courrier au Collège communal : Yvoir (rue de l'Hôtel de Ville 1, 5530), Assesse (Esplanade des citoyens 4, 5330), Anhée (place communale 6, 5337), Onhaye (rue Albert Martin 3, 5520), Dinant (rue Grande 112, 5500)",
+   "Le dossier complet (étude d'incidences, photomontages, avis) se consulte sur le site de la commune d'Anhée",
+   "Précédent en France : à Melgven (Finistère), la Cour de cassation a rendu définitive le 10 décembre 2026 la condamnation du promoteur du parc de Kergleuziou à indemniser 13 riverains (environ 730 000 euros au total) pour les nuisances et la perte de valeur de leurs maisons, même sans mise en vente. En Belgique, les troubles anormaux de voisinage relèvent du Code civil (article 3.101) : à examiner avec un avocat"
+  ],
+  "src": "Dossier d'enquête publique Storm 97 (site de la commune d'Anhée) ; Storm, fiche « Wind Farm Evrehailles » ; Occupons le Terrain (9 décembre 2026) ; collectif Horizon Libre Yvoir ; Le Télégramme (18 décembre 2026), Melgven",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Je m'oppose à la demande de permis unique de STORM 97 pour 5 éoliennes sur le plateau d'Évrehailles",
+   "Le projet est proche du site classé de Poilvache et domine la vallée de la Meuse, paysage remarquable et zone touristique",
+   "Je demande que l'on vérifie le respect des distances entre parcs éoliens prévues par le Cadre de référence éolien wallon, compte tenu des parcs existants et en projet aux alentours",
+   "Le sous-sol karstique et les captages d'eau (dont celui de la Brasserie du Bocq) doivent être protégés ; les coulées de boue de 2018 à Houx montrent la fragilité du site",
+   "Je demande que mes remarques figurent au procès-verbal de clôture de l'enquête publique et d'être informé(e) de la décision"
+  ],
+  "pays": "Belgique",
+  "lettre": {
+   "objet": "Enquête publique – demande de permis unique de STORM 97 (5 éoliennes à Évrehailles, Yvoir) : réclamation",
+   "intro": "Dans le cadre de l'enquête publique relative à la demande de permis unique introduite par la société STORM 97 pour la construction et l'exploitation de 5 éoliennes sur le plateau d'Évrehailles, je vous fais part de mes observations :",
+   "demande": "Pour ces raisons, je vous demande de remettre un avis défavorable sur ce projet. Je vous remercie de joindre la présente réclamation au dossier.",
+   "note": "L'enquête publique est close depuis le 21 décembre 2026 : cette lettre ne peut plus être jointe au dossier. Gardez-la comme base si un recours est introduit contre le permis."
+  }
+ },
+ {
+  "id": "lotissement-fy-aywaille",
+  "type": "bet",
+  "lat": 50.4405,
+  "lng": 5.688,
+  "etage": "Commune",
+  "titre": "Lotissement Thomas & Piron dans le hameau de Fy (Aywaille)",
+  "ou": "Liège, Belgique · hameau de Fy (Harzé, Aywaille), grande prairie · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Modification de voirie refusée par la Région wallonne (fin juin 2026) ; le promoteur prépare des plans modifiés",
+   "j": null,
+   "unite": "La commune a jusqu'au 10 mars 2027 pour recevoir les plans modifiés ; puis CCATM, Conseil communal et Collège"
+  },
+  "faits": [
+   "Thomas & Piron veut construire 10 maisons (11 lots avec une cabine électrique) sur une prairie du hameau de Fy, qui compte une vingtaine d'habitations : près de 50 % de population en plus d'un coup",
+   "C'est la troisième tentative : un premier projet de 15 maisons avait été abandonné en 2023",
+   "Plus de 700 réclamations (728 selon la DH) lors de l'enquête publique",
+   "Le 12 mars 2026, le Conseil communal d'Aywaille a voté la modification de voirie (un chemin de campagne transformé en route) ; l'opposition a voté contre",
+   "Les riverains ont introduit un recours au Gouvernement wallon fin avril 2026 ; fin juin 2026, la Région a refusé la modification de voirie, pour des motifs de forme (plans incomplets ou erronés)",
+   "Des chênes du site sont classés « remarquables », ce qui limite les travaux",
+   "Collectif d'habitants « Stop Béton – Protégeons nos campagnes »"
+  ],
+  "src": "Occupons le Terrain (13 novembre 2026) ; L'Avenir (13 mars et 25 avril 2026) ; La DH (2 janvier et 25 avril 2026)",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Belgique"
+ },
+ {
+  "id": "datacenter-gland",
+  "type": "dc",
+  "lat": 46.4125,
+  "lng": 6.2635,
+  "etage": "Commune",
+  "titre": "Deuxième data center de Stack dans la zone des Avouillons, à Gland (Vaud)",
+  "ou": "Vaud, Suisse · zone industrielle des Avouillons, Gland (district de Nyon) · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Permis de construire accordé par la commune pour un second data center",
+   "j": null,
+   "unite": "Construction prévue au premier semestre 2027, à quelques mètres du premier"
+  },
+  "faits": [
+   "Le premier data center (entreprise américaine Stack, 80 000 serveurs) consomme 314 millions de kWh par an, autant que 14 000 habitants (RTS)",
+   "Le permis du second a été accordé malgré la présence d'une nappe phréatique",
+   "Le chauffage à distance promis depuis dix ans ne fonctionne toujours pas ; il ne viendrait qu'avec le second data center",
+   "30 emplois au lieu des 232 attendus par le canton",
+   "Le député Vert Alberto Mocchi a déposé plusieurs interventions au Grand Conseil vaudois (énergies renouvelables, récupération de chaleur, eau, réseau électrique)",
+   "Pour comparaison : l'objectif éolien du canton de Vaud est de 750 millions de kWh par an d'ici 2050, sur 19 sites (vd.ch)",
+   "À vérifier : la consommation du second data center (« environ 314 millions de kWh » selon un post Facebook généré par IA, sans source)"
+  ],
+  "src": "RTS, « Data center de Gland : une enquête entre promesses et réalité » (2 décembre 2026) ; 24 heures (3 décembre 2026) ; Canton de Vaud, page Énergie éolienne",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Suisse"
+ },
+ {
+  "id": "google-feluy",
+  "type": "dc",
+  "lat": 50.548,
+  "lng": 4.255,
+  "etage": "Région",
+  "titre": "Datacenter Google du zoning de Feluy (Seneffe, Écaussinnes)",
+  "ou": "Hainaut, Belgique · zoning de Feluy, près de Nivelles · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Permis modificatif refusé par la Région wallonne le 8 décembre 2026 — Google (Crystal Computing) a 20 jours à partir du 9 décembre pour faire recours auprès du Gouvernement wallon",
+   "j": null,
+   "unite": "Réunion d'information citoyenne le jeudi 17 décembre 2026 à 18 h 30, salle « Notre Maison », rue de l'Avedelle 173, Marche-lez-Écaussinnes"
+  },
+  "faits": [
+   "Google a acheté des terrains dans le zoning de Feluy en 2022 ; un permis pour trois datacenters (environ 62 MW au total) a été accordé en 2024, sur une parcelle d'environ 21 hectares",
+   "En septembre 2026, Google a demandé un permis modificatif pour remplacer les trois bâtiments par un seul, plus puissant : de 62 à 160 MW selon De Tijd",
+   "Une cinquantaine de courriers d'opposition ont été envoyés aux communes pendant l'enquête publique (selon le collectif Stop data centers)",
+   "Le 8 décembre 2026, la Région wallonne a refusé ce permis modificatif : le projet changeait trop profondément le permis de 2024, avec un équipement bien plus gourmand en énergie et une imperméabilisation des sols jugée excessive (plus de 60 % de la parcelle) ; elle demande d'abord à Google une vision globale de ses sites wallons (Nicolas Yernaux, porte-parole du SPW)",
+   "Le collège communal d'Écaussinnes avait remis un avis favorable sous conditions ; le bourgmestre Sébastien Deschamps se dit « assez surpris » par le refus",
+   "Google a 20 jours pour introduire un recours auprès du Gouvernement wallon : c'est le ministre François Desquesnes qui tranchera, comme il l'a fait pour le site de Farciennes, que Google conteste au Conseil d'État",
+   "Selon Zèbre Magazine (15 décembre 2026), le bourgmestre d'Écaussinnes travaille au cabinet de ce même ministre ; L'Avenir évoque sa « double casquette » auprès du ministre Desquesnes dans un autre dossier (Boucle du Hainaut) — conflit d'intérêts possible, à suivre",
+   "Google négocie aussi deux terrains voisins, 50 hectares au total, sur l'ancien site pétrochimique de BASF (selon Occupons le Terrain)"
+  ],
+  "src": "Euronews (9 décembre 2026) ; The Brussels Times ; ITdaily d'après De Tijd (10 décembre 2026) ; Stuut, « Une victoire contre Google à Feluy » (10 décembre 2026) ; Zèbre Magazine, Facebook (15 décembre 2026, d'après Le Soir, 7sur7, DCmag, 20 Minutes) ; L'Avenir ; Occupons le Terrain (30 novembre 2026)",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Belgique"
+ },
+ {
+  "id": "sepia-cagny",
+  "type": "dc",
+  "lat": 49.149,
+  "lng": -0.262,
+  "etage": "Commune",
+  "titre": "Datacenter et campus IA de Sepia Infrastructure à Cagny (près de Caen)",
+  "ou": "Calvados, France · friche de l'ancienne sucrerie Saint-Louis, 23 hectares · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Projet annoncé, permis de construire pas encore déposé",
+   "j": null,
+   "unite": "Dépôt du permis attendu au 1er semestre 2027 ; un collectif d'habitants fait circuler une pétition"
+  },
+  "faits": [
+   "Porteur du projet : Sepia Infrastructure ; client du datacenter inconnu",
+   "Puissance annoncée : 240 MW ; investissement d'un milliard d'euros ; bâtiments sur 7 des 23 hectares de la friche",
+   "Achat du terrain prévu fin janvier ou début février 2027",
+   "Le promoteur annonce 200 emplois, aucune consommation d'eau et un bruit limité à 40 décibels (promesses non vérifiées par une autorité)",
+   "Des habitants ont créé un collectif : ils craignent la consommation d'électricité et d'eau, le bruit et la baisse de valeur de leurs maisons",
+   "Réunion publique d'information le 10 décembre 2026 à la salle des fêtes de Cagny"
+  ],
+  "src": "Ouest-France (décembre 2026) ; ICI Normandie ; France 3 Normandie",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "datacenter-ballainvilliers",
+  "type": "dc",
+  "lat": 48.675,
+  "lng": 2.297,
+  "etage": "Commune",
+  "titre": "Datacenter Data Serres (Goodman) à Ballainvilliers (Essonne)",
+  "ou": "Essonne, France · 25 chemin des Bellebats · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Enquête publique ouverte jusqu'au 9 janvier 2027 à 12 h",
+   "j": null,
+   "unite": "Décision finale du préfet de l'Essonne après l'enquête ; travaux annoncés de 2027 à 2032"
+  },
+  "faits": [
+   "Porteur : la SNC Data Serres, filiale de Goodman France, qui n'exploite encore aucun datacenter en France (selon la mairie)",
+   "Six salles informatiques et 44 groupes électrogènes de secours ; 116,9 MW à pleine charge vers 2039 et 883,2 GWh d'électricité par an selon l'Autorité environnementale (Data Serres annonce environ 582 GWh)",
+   "Avis favorable sous conditions du conseil municipal de Ballainvilliers le 12 octobre 2026",
+   "La commune voisine de Longpont-sur-Orge a voté contre à l'unanimité le 22 octobre 2026",
+   "Des habitants disent ne pas avoir eu de réponses claires ; manifestation d'habitants et d'élus d'opposition le 21 novembre 2026",
+   "Un des nombreux projets de l'Essonne : le collectif « Data Center 91 Parlons en » en recense aussi à Nozay, Paray-Vieille-Poste, Lisses, Brétigny-sur-Orge, Les Ulis, Réau, Villebon-sur-Yvette et Le Coudray-Montceaux / Corbeil-Essonnes ; selon RTE, l'Essonne avait déjà 440 MW de datacenters raccordés en avril 2025 et 1 105 MW en cours de raccordement"
+  ],
+  "src": "Mairie de Ballainvilliers (page data center, enquête publique) ; avis de l'Autorité environnementale ; Ouest-France (novembre 2026) ; Institut Paris Région ; collectif Data Center 91 Parlons en",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "eolien-storm-mellier-thibessart",
+  "type": "eol",
+  "lat": 49.79,
+  "lng": 5.525,
+  "etage": "Région",
+  "titre": "Éoliennes Storm le long de l'E411 (Mellier, Léglise, Thibessart)",
+  "ou": "Léglise, province de Luxembourg, Belgique · le long de l'E411, entre Mellier, Léglise, Nivelet et Thibessart · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "2 éoliennes sur 3 autorisées sur recours par le Gouvernement wallon (10 novembre 2026)",
+   "j": null,
+   "unite": "Décision consultable à la commune de Léglise jusqu'au 14 décembre 2026 ; recours au Conseil d'État dans les 60 jours"
+  },
+  "faits": [
+   "Demande de permis unique de STORM 47 (Anvers) pour trois éoliennes entre Mellier, Léglise et Thibessart",
+   "Permis refusé le 15 juin 2026",
+   "Sur recours de Storm, le Gouvernement wallon a autorisé le 10 novembre 2026 deux des trois éoliennes",
+   "La décision se consulte à l'administration communale de Léglise (rue du Chaudfour 2) du 23 novembre au 14 décembre 2026, les jours ouvrables, et le samedi de 9 h à 12 h sur rendez-vous (063 43 00 08 ou 063 43 00 02)",
+   "Tout tiers intéressé peut introduire un recours au Conseil d'État dans les 60 jours (selon l'avis communal, à compter de la notification de la décision)",
+   "Lors de sa présentation en octobre 2025, le projet comptait trois éoliennes de 250 m de haut (180 m dans le projet de 2018), pour environ 45 000 MWh par an",
+   "Précédent en France : à Melgven (Finistère), la Cour de cassation a rendu définitive le 10 décembre 2026 la condamnation du promoteur du parc de Kergleuziou à indemniser 13 riverains (environ 730 000 euros au total) pour les nuisances et la perte de valeur de leurs maisons, même sans mise en vente. En Belgique, les troubles anormaux de voisinage relèvent du Code civil (article 3.101) : à examiner avec un avocat"
+  ],
+  "src": "Commune de Léglise, avis d'octroi partiel sur recours (24 novembre 2026) ; TV Lux (9 octobre 2025) ; La DH (14 octobre 2025) ; Le Télégramme (18 décembre 2026), Melgven",
+  "pour": 0,
+  "contre": 0,
+  "points": [
+   "Introduire, au nom de la commune, un recours en annulation (et si possible en suspension) au Conseil d'État contre la décision du 10 novembre 2026, dans le délai de 60 jours",
+   "Me communiquer la date de notification de cette décision à la commune, pour que les habitants connaissent la date limite exacte de leur propre recours",
+   "Me transmettre une copie de la décision et de ses motifs, au titre du droit d'accès aux documents administratifs",
+   "Informer publiquement les habitants de la suite que la commune donnera à ce dossier"
+  ],
+  "pays": "Belgique",
+  "lettre": {
+   "objet": "Éoliennes STORM 47 entre Mellier, Léglise et Thibessart : demande de recours au Conseil d'État",
+   "intro": "Habitant(e) de la région, je vous écris au sujet de la décision du Gouvernement wallon du 10 novembre 2026 qui autorise, sur recours de la société STORM 47, deux éoliennes entre Mellier, Léglise et Thibessart, alors que le permis unique avait été refusé le 15 juin 2026. Je demande au Collège communal de :",
+   "demande": "Je vous remercie de l'attention que vous porterez à cette demande et vous prie de me tenir informé(e) de votre décision.",
+   "note": "À envoyer au Collège communal de Léglise, rue du Chaudfour 2, 6860 Léglise (ou à déposer à l'administration communale), de préférence avant le 14 décembre 2026. Gardez une preuve d'envoi. Pour un recours personnel au Conseil d'État, prenez conseil auprès d'un avocat sans tarder : le délai de 60 jours est court."
+  }
+ },
+ {
+  "id": "eolien-aire-leglise",
+  "type": "eol",
+  "lat": 49.83,
+  "lng": 5.48,
+  "etage": "Région",
+  "titre": "Éolienne sur l'aire autoroutière de Léglise (E411)",
+  "ou": "Aire autoroutière dite de Léglise, 6840 Neufchâteau, province de Luxembourg, Belgique · position approximative",
+  "ouverte": false,
+  "statut": {
+   "t": "Demande de permis unique soumise à enquête publique (avis du 4 septembre 2026)",
+   "j": null,
+   "unite": "Décision des fonctionnaires technique et délégué attendue"
+  },
+  "faits": [
+   "Demande de permis unique de la SRL Air Eolienne de Léglise pour construire et exploiter une éolienne de 4,8 MW au plus sur l'aire autoroutière dite de Léglise",
+   "Avis d'enquête publique de la commune de Léglise daté du 4 septembre 2026 (page retirée depuis du site de la commune)",
+   "Une première demande du même demandeur, pour une éolienne de 2,99 MW au même endroit, avait été refusée le 21 octobre 2021 par les fonctionnaires technique et délégué",
+   "Précédent en France : à Melgven (Finistère), la Cour de cassation a rendu définitive le 10 décembre 2026 la condamnation du promoteur du parc de Kergleuziou à indemniser 13 riverains (environ 730 000 euros au total) pour les nuisances et la perte de valeur de leurs maisons, même sans mise en vente. En Belgique, les troubles anormaux de voisinage relèvent du Code civil (article 3.101) : à examiner avec un avocat"
+  ],
+  "src": "Commune de Léglise : avis d'enquête publique (4 septembre 2026) et avis de refus du permis unique (21 octobre 2021) ; Le Télégramme (18 décembre 2026), Melgven",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Belgique"
+ },
+ {
+  "id": "eolien-fauvillers-leglise",
+  "type": "eol",
+  "lat": 49.862,
+  "lng": 5.623,
+  "etage": "Région",
+  "titre": "Parc éolien Elicio de Fauvillers-Léglise (5 éoliennes)",
+  "ou": "Province de Luxembourg, Belgique · derrière le terrain de football de Witry, entre Volaiville et Winville · position approximative",
+  "ouverte": false,
+  "statut": {
+   "t": "Enquête publique close le 7 décembre 2026",
+   "j": null,
+   "unite": "Avis commun des deux communes, puis décision de la Région wallonne ; recours possible ensuite"
+  },
+  "faits": [
+   "Demande de permis unique déposée par Elicio pour cinq éoliennes : trois sur Léglise, deux sur Fauvillers",
+   "Elicio, société d'Ostende, appartient au groupe Nethys",
+   "Enquête publique du 6 novembre au 7 décembre 2026",
+   "La commune de Léglise affiche déjà son opposition ; les deux communes remettront un avis commun à la Région wallonne",
+   "Selon le collectif citoyen, d'après le dossier d'enquête : jusqu'à 230 m de haut en bout de pale, 28,5 MW au plus, permis demandé pour 30 ans",
+   "Selon le collectif, le Pôle Aménagement du territoire a rendu le 30 octobre 2026 un avis favorable avec réserves",
+   "Un collectif citoyen Fauvillers-Léglise s'oppose au projet et a proposé un modèle de réclamation pendant l'enquête (stopeolien.be)",
+   "Précédent en France : à Melgven (Finistère), la Cour de cassation a rendu définitive le 10 décembre 2026 la condamnation du promoteur du parc de Kergleuziou à indemniser 13 riverains (environ 730 000 euros au total) pour les nuisances et la perte de valeur de leurs maisons, même sans mise en vente. En Belgique, les troubles anormaux de voisinage relèvent du Code civil (article 3.101) : à examiner avec un avocat"
+  ],
+  "src": "La DH (3 novembre 2026) ; collectif citoyen Fauvillers-Léglise, stopeolien.be (décembre 2026) ; Le Télégramme (18 décembre 2026), Melgven",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Belgique"
+ },
+ {
+  "id": "google-ecopole",
+  "type": "dc",
+  "lat": 50.421,
+  "lng": 4.568,
+  "etage": "Région",
+  "titre": "Datacenter Google de l'Écopôle (Farciennes, Aiseau-Presles)",
+  "ou": "Hainaut · 53 hectares sur Farciennes, Aiseau-Presles et Sambreville · position approximative",
+  "ouverte": true,
+  "statut": {
+   "t": "Audience au Conseil d'État le jeudi 7 janvier 2027 à 14 h 30 (recours de Google) — chantier arrêté par la Région depuis le 26 novembre 2026",
+   "j": null,
+   "unite": "Rassemblement citoyen devant le Conseil d'État, rue d'Arlon 94-102, 1040 Bruxelles ; audience ouverte au public, sur inscription auprès d'Occupons le Terrain"
+  },
+  "faits": [
+   "Projet de Google (filiale Crystal Computing) sur 53 hectares de l'Écopôle, à cheval sur Farciennes, Aiseau-Presles et Sambreville",
+   "Permis de 2024 pour trois datacenters refroidis à l'air ; en 2025, Google demande d'en fusionner deux en un plus gros, refroidi avec l'eau de la Sambre",
+   "Modification approuvée par l'administration au printemps, contestée par un recours citoyen, puis refusée en août par le ministre François Desquesnes, à cause des besoins en eau en pleine sécheresse",
+   "Le 25 novembre, Greenpeace dénonce la poursuite des travaux, images satellites à l'appui, et lance une procédure d'urgence",
+   "Le 26 novembre, des contrôleurs de la Région ordonnent l'arrêt du chantier : un bâtiment de 30 000 m² (3 hectares) était quasiment terminé",
+   "Google affirme que son permis de 2024 reste valable et dit avoir poursuivi les travaux pour préserver et sécuriser le site ; le cabinet du ministre confirme que ce permis initial reste valable s'il est respecté",
+   "Ni l'investissement, ni la consommation d'eau ou d'électricité prévue ne sont publiés",
+   "Google a demandé au Conseil d'État, le 17 octobre 2026, la suspension et l'annulation du refus ; des riverains et Greenpeace ont demandé à intervenir dans la procédure (Data Centre Litigation Observatory)",
+   "Le refroidissement refusé aurait pu puiser jusqu'à 600 m³ d'eau par heure dans la Sambre, soit 600 000 litres",
+   "Le 2 décembre 2026, l'administration wallonne de l'urbanisme a indiqué qu'une partie du site a été construite illégalement, sans correspondre au permis de 2024 ; le parquet de Charleroi a 90 jours pour décider de poursuivre ou non (Data Centre Litigation Observatory)",
+   "Jeudi 7 janvier, bus gratuit annoncé par Occupons le Terrain : Grand-Place de Sambreville 12 h, Grand-Place de Farciennes 12 h 15, chaussée de Mons 22 à Nivelles 13 h, arrivée à Bruxelles 14 h 15, retour vers 16 h 30. Horaires à confirmer lors de l'inscription, sur la page Facebook d'Occupons le Terrain"
+  ],
+  "src": "RTBF (25, 26 et 27 novembre 2026) ; Data Centre Litigation Observatory, dossier DCLO-1300 ; Occupons le Terrain, Facebook (2 janvier 2027)",
+  "pour": 0,
+  "contre": 0,
+  "article": {
+   "titre": "Google construit plus vite que la loi",
+   "texte": [
+    "Le 26 novembre, la Région wallonne a dû envoyer des contrôleurs pour arrêter un chantier de Google à l'Écopôle de Farciennes et d'Aiseau-Presles. Sur place, un bâtiment de 30 000 m², trois hectares, était quasiment terminé. Trois mois plus tôt, le ministre de l'Aménagement du territoire avait pourtant refusé la modification du permis que Google demandait.",
+    "Ce que Google voulait : fusionner deux de ses trois datacenters en un seul, plus grand, et le refroidir avec l'eau de la Sambre. En pleine sécheresse, le ministre a dit non, en pointant les besoins en eau du projet. Greenpeace a alerté le 25 novembre, images satellites à l'appui : les travaux continuaient.",
+    "Google répond que son permis de 2024 reste valable et que les travaux visaient à préserver et à sécuriser le site. Le cabinet du ministre confirme que le permis initial reste valable, à condition d'être respecté. Toute la question est donc là : construisait-on les bâtiments autorisés, ou le grand bâtiment refusé ? Les contrôleurs, puis le Conseil d'État le 7 janvier, devront y répondre.",
+    "Ce que personne ne publie : ni le montant de l'investissement, ni l'eau, ni l'électricité que ce site consommera. Pour son autre site wallon, à Saint-Ghislain, Greenpeace parle d'un milliard de litres d'eau prélevés chaque année, dont un quart seulement serait restitué.",
+    "DP demande quatre choses : le maintien du refus du refroidissement par la Sambre ; aucune régularisation après coup d'un bâtiment construit hors permis ; la publication des consommations d'eau et d'électricité prévues ; et un moratoire wallon sur les nouveaux datacenters tant que l'eau et l'électricité ne sont pas encadrées.",
+    "Pour agir : écrivez votre contestation ci-dessous, votez sur la question du moratoire dans l'onglet Votes, et signez la pétition au Parlement de Wallonie dès qu'elle sera ouverte."
+   ]
+  },
+  "lettre": {
+   "objet": "Datacenter Google de l'Écopôle (Farciennes, Aiseau-Presles) : demande de maintien du refus et de transparence",
+   "intro": "Habitant(e) de Wallonie, je vous écris au sujet du chantier du datacenter de Google à l'Écopôle de Farciennes et d'Aiseau-Presles, arrêté par vos services le 26 novembre 2026. Je vous demande de :",
+   "demande": "Je vous remercie pour la décision prise en août et pour l'arrêt du chantier, et je souhaite être informé(e) des suites données à ce dossier.",
+   "note": "À envoyer au cabinet du ministre wallon de l'Aménagement du territoire (adresse sur son site officiel), avec copie aux communes de Farciennes et d'Aiseau-Presles. Gardez une preuve d'envoi."
+  },
+  "points": [
+   "Maintenir le refus du refroidissement par l'eau de la Sambre",
+   "Refuser toute régularisation après coup d'un bâtiment construit hors permis",
+   "Faire dresser procès-verbal si les travaux ne respectaient pas le permis valide",
+   "Publier les consommations d'eau et d'électricité prévues pour le site",
+   "Instaurer un moratoire sur les nouveaux datacenters tant que l'eau et l'électricité ne sont pas encadrées"
+  ],
+  "pays": "Belgique"
+ },
+ {
+  "id": "compteurs-wallonie",
+  "type": "cpt",
+  "lat": 50.4669,
+  "lng": 4.8675,
+  "etage": "Région",
+  "titre": "Compteurs communicants imposés en Wallonie",
+  "ou": "Toute la Wallonie · ORES et RESA · pose généralisée d'ici fin 2029",
+  "ouverte": true,
+  "statut": {
+   "t": "Pose imposée depuis le 9 janvier 2026",
+   "j": null,
+   "unite": "Seule la fonction communicante peut être refusée : gratuitement dans les 15 jours, payant ensuite"
+  },
+  "faits": [
+   "Le Gouvernement wallon vise un compteur communicant chez tout le monde d'ici le 31 décembre 2029",
+   "Depuis le 9 janvier 2026 (décret du 19 décembre 2025), la pose ne peut plus être refusée ; seule la fonction communicante peut l'être, gratuitement dans les 15 jours après la pose, ensuite contre paiement (tarif approuvé par la CWaPE le 26 mars 2026)",
+   "L'Autorité de protection des données s'est opposée à un déploiement obligatoire (avis sur un projet de texte antérieur)",
+   "Le 3 avril 2026, la CWaPE a constaté que le solde de plus de 2 000 compteurs à prépaiement d'ORES n'était pas mis à jour (panne logicielle de juin 2025, repérée en septembre 2025)",
+   "En 2025, la CWaPE a pris plusieurs décisions de sanction contre ORES (factures de régularisation bloquées)",
+   "Selon CHRONIK.be citant L'Echo (novembre 2026) : environ 8 900 compteurs ORES et 2 529 compteurs RESA mélangent heures pleines et heures creuses, et une partie des données serait perdue. Chiffres pas encore vérifiés par DP"
+  ],
+  "src": "CWaPE (décisions 2025-2026) ; Selectra (2026) ; RTBF ; Autorité de protection des données ; CHRONIK.be citant L'Echo (à vérifier)",
+  "pour": 0,
+  "contre": 0,
+  "lettre": {
+   "objet": "Contestation : compteur communicant et facturation (heures pleines / heures creuses)",
+   "intro": "Je conteste par la présente le fonctionnement de mon compteur communicant et la facturation qui en découle, pour les motifs suivants :",
+   "demande": "Je demande la vérification de mon compteur et de mes index, la rectification de mes factures sur la base de mes propres relevés, et une réponse écrite. À défaut de réponse satisfaisante, je saisirai le Service régional de médiation pour l'énergie.",
+   "note": "À envoyer par écrit à votre fournisseur ET à votre gestionnaire de réseau (ORES ou RESA), avec vos photos d'index datées. Sans réponse : Service régional de médiation pour l'énergie (gratuit). Un contrôle du compteur est gratuit s'il est défectueux, payant sinon : demandez le prix avant."
+  },
+  "points": [
+   "Mes heures creuses semblent comptées en heures pleines, ou l'inverse",
+   "Le solde affiché sur mon compteur à prépaiement ne correspond pas à mes recharges",
+   "Ma facture a fortement augmenté sans changement de mes habitudes",
+   "Mes données de consommation ont été perdues ou remplacées par une estimation",
+   "Je refuse la fonction communicante de mon compteur"
+  ],
+  "pays": "Belgique"
+ },
+ {
+  "id": "petit-landau",
+  "type": "dc",
+  "lat": 47.7287,
+  "lng": 7.5136,
+  "etage": "Pays",
+  "titre": "Datacenter Microsoft de Petit-Landau et Hombourg",
+  "ou": "Haut-Rhin, France · environ 40 hectares · 2 milliards d'euros",
+  "ouverte": false,
+  "statut": {
+   "t": "Avis favorable du commissaire enquêteur (25 août 2026)",
+   "j": null,
+   "unite": "Les opposants envisagent un recours en justice"
+  },
+  "faits": [
+   "Enquête publique du 1er juin au 3 juillet 2026 ; le collectif « IA pas moyen » a demandé en vain une prolongation",
+   "Le projet exige une modification du plan local d'urbanisme",
+   "Étude d'impact : +0,5 à 1 °C à 1 m du sol au fonctionnement maximal",
+   "Avis favorable du commissaire enquêteur malgré l'opposition"
+  ],
+  "src": "Reporterre ; Génération NT ; KultureGeek (août 2026)",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "a69",
+  "type": "route",
+  "lat": 43.571,
+  "lng": 2.012,
+  "etage": "Pays",
+  "titre": "Autoroute A69 Castres-Toulouse",
+  "ou": "Tarn et Haute-Garonne, France · environ 53 km",
+  "ouverte": false,
+  "trace": [
+   [
+    43.656,
+    1.66
+   ],
+   [
+    43.64,
+    1.8
+   ],
+   [
+    43.571,
+    2.012
+   ],
+   [
+    43.556,
+    2.117
+   ],
+   [
+    43.606,
+    2.24
+   ]
+  ],
+  "statut": {
+   "t": "Autorisation annulée en première instance, travaux relancés en appel",
+   "j": null,
+   "unite": "Statut actuel à vérifier"
+  },
+  "faits": [
+   "Arbres abattus, zones humides et espèces protégées touchées",
+   "Le tribunal administratif de Toulouse a annulé l'autorisation environnementale en février 2025",
+   "La cour administrative d'appel a ensuite permis la reprise des travaux (mai 2025)"
+  ],
+  "src": "Décisions du tribunal administratif et de la cour administrative d'appel de Toulouse ; presse",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "google-muhos",
+  "type": "dc",
+  "lat": 64.808,
+  "lng": 25.993,
+  "etage": "Pays",
+  "titre": "Datacenter Google de Muhos",
+  "ou": "Ostrobotnie du Nord, Finlande · environ 330 hectares défrichés",
+  "ouverte": false,
+  "statut": {
+   "t": "Chantier suspendu par l'autorité finlandaise (octobre 2026)",
+   "j": null,
+   "unite": "Une victoire : le régulateur a fait arrêter les travaux"
+  },
+  "faits": [
+   "Environ 330 hectares de forêt défrichés avant la fin de l'évaluation d'impact environnemental obligatoire",
+   "Environ 250 000 arbres abattus, selon une enquête du Guardian",
+   "L'autorité finlandaise des licences et du contrôle (LVV) a ordonné à Tuike Finland, filiale de Google, de suspendre les travaux au plus tard le 23 octobre 2026 : abattage, terrassement, dynamitage, drainage, routes de chantier",
+   "Google reconnaît ne pas avoir respecté « ses propres standards » et promet de replanter 130 hectares",
+   "Le Premier ministre Petteri Orpo a parlé d'une « douche froide » ; plus de 93 000 personnes ont signé une pétition pour mieux encadrer les datacenters"
+  ],
+  "src": "Al Jazeera (7 octobre 2026) ; TechTarget ; Data Center Knowledge ; The Guardian",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Finlande"
+ },
+ {
+  "id": "google-kajaani",
+  "type": "dc",
+  "lat": 64.117,
+  "lng": 27.083,
+  "etage": "Pays",
+  "titre": "Datacenter Google de Kajaani (Otanmäki)",
+  "ou": "Kainuu, Finlande · près de 200 hectares défrichés",
+  "ouverte": false,
+  "statut": {
+   "t": "Chantier suspendu par l'autorité finlandaise (octobre 2026)",
+   "j": null,
+   "unite": "Évaluation d'impact environnemental attendue"
+  },
+  "faits": [
+   "Un peu moins de 200 hectares défrichés avant la fin de l'évaluation d'impact environnemental",
+   "Environ 150 000 arbres abattus à Otanmäki, selon l'Association finlandaise pour la conservation de la nature",
+   "Même ordre de suspension de la LVV que pour Muhos"
+  ],
+  "src": "Al Jazeera (7 octobre 2026) ; TechTarget ; Data Center Knowledge ; The Guardian",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "Finlande"
+ },
+ {
+  "id": "a412",
+  "type": "route",
+  "lat": 46.305,
+  "lng": 6.392,
+  "etage": "Pays",
+  "titre": "Autoroute A412 Machilly-Thonon (Chablais)",
+  "ou": "Haute-Savoie, France · 16,5 km entre Machilly et Thonon-les-Bains, 12 communes · tracé approximatif",
+  "ouverte": false,
+  "trace": [
+   [
+    46.251,
+    6.329
+   ],
+   [
+    46.266,
+    6.373
+   ],
+   [
+    46.305,
+    6.392
+   ],
+   [
+    46.336,
+    6.453
+   ],
+   [
+    46.358,
+    6.48
+   ]
+  ],
+  "statut": {
+   "t": "Abattages en cours depuis le 1er septembre 2026",
+   "j": null,
+   "unite": "Suspension refusée par la cour administrative d'appel de Lyon (mi-octobre 2026)"
+  },
+  "faits": [
+   "2x2 voies à 110 km/h avec péage sans barrière ; 315 millions d'euros de travaux selon le Département de Haute-Savoie",
+   "Selon les opposants : 186 hectares pris, dont 80 de forêt, 30 de zones humides et 76 de terres agricoles",
+   "Travaux lancés le 1er septembre 2026 après l'autorisation du préfet ; selon la presse suisse, 85 % de l'emprise défrichée en six semaines",
+   "Une trentaine d'associations en justice ; la Ville de Genève et six communes ont demandé l'arrêt immédiat du chantier",
+   "Militants perchés dans les arbres et ZAD sur le tracé depuis novembre 2025 ; Thomas Brail (GNSA) placé en garde à vue sur le chantier à Perrignier en septembre 2026",
+   "France Nature Environnement a signalé au procureur des abattages faits près de militants perchés"
+  ],
+  "src": "Reporterre ; RTS ; Tribune de Genève ; Département de Haute-Savoie (avril 2026) ; France 3 ; La Relève et La Peste ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "rn164-guerledan",
+  "type": "route",
+  "lat": 48.207,
+  "lng": -3.0,
+  "etage": "Pays",
+  "titre": "RN164 en 2x2 voies à Guerlédan",
+  "ou": "Côtes-d'Armor, Bretagne, France · environ 11 km autour de Guerlédan · tracé approximatif",
+  "ouverte": false,
+  "trace": [
+   [
+    48.213,
+    -3.06
+   ],
+   [
+    48.207,
+    -3.0
+   ],
+   [
+    48.212,
+    -2.95
+   ]
+  ],
+  "statut": {
+   "t": "Chantier en cours de démarrage (novembre 2026)",
+   "j": null,
+   "unite": "Opposition du collectif Less Béton"
+  },
+  "faits": [
+   "Élargissement de la RN164 en 2x2 voies sur environ 11 km autour de Guerlédan",
+   "Coût annoncé : 130 millions d'euros (95 millions en 2024) ; selon le GNSA, pour un gain de temps d'environ 1 min 30",
+   "Selon les opposants : 33 hectares bétonnés et un site Natura 2000 menacé",
+   "Concertation publique en septembre 2025, marquée par une forte opposition",
+   "21 novembre 2026 : environ 200 personnes rassemblées au pont de Goléron, avec Thomas Brail (GNSA)"
+  ],
+  "src": "Ouest-France (21 et 22 novembre 2026) ; France 3 Bretagne ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "a104bis-acheres",
+  "type": "route",
+  "lat": 48.957,
+  "lng": 2.06,
+  "etage": "Région",
+  "titre": "« A104bis » : pont d'Achères et liaison RD30-RD190",
+  "ou": "Yvelines, Île-de-France · entre Achères et Carrières-sous-Poissy · position approximative",
+  "ouverte": false,
+  "statut": {
+   "t": "Travaux préparatoires commencés (novembre 2026)",
+   "j": null,
+   "unite": "Recours rejeté le 31 mars 2026 ; les opposants poursuivent"
+  },
+  "faits": [
+   "Liaison routière en 2x2 voies RD30-RD190 avec un nouveau pont sur la Seine, surnommée « A104bis » par les opposants",
+   "Coût estimé à 200 millions d'euros",
+   "L'association Non au Pont d'Achères dénonce l'artificialisation des sols, la perte de biodiversité, le bruit, la pollution et le trafic",
+   "Le tribunal administratif de Versailles a rejeté le recours contre l'autorisation environnementale le 31 mars 2026",
+   "22 novembre 2026 : marche à Carrières-sous-Poissy, à quelques mètres des travaux préparatoires"
+  ],
+  "src": "Temps Réel 78 (16 novembre 2026) ; France 3 Paris Île-de-France ; non-pont-acheres.org ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "ceog-guyane",
+  "type": "sol",
+  "lat": 5.48,
+  "lng": -53.95,
+  "etage": "Pays",
+  "titre": "Centrale solaire CEOG en forêt guyanaise (Mana)",
+  "ou": "Mana, Guyane (France) · près du village kali'na de Prospérité · position approximative",
+  "ouverte": false,
+  "statut": {
+   "t": "Centrale construite malgré l'opposition du village",
+   "j": null,
+   "unite": "Mise en service annoncée pour juillet 2026 : à vérifier"
+  },
+  "faits": [
+   "Centrale solaire avec stockage par batteries et hydrogène pour environ 10 000 foyers ; actionnaire majoritaire Meridiam, cofinancement de l'Agence française de développement",
+   "16 hectares de forêt abattus, dans une forêt ancestrale kali'na",
+   "Le chef du village de Prospérité ne s'opposait pas à la centrale mais à son emplacement ; des peuples autochtones ont porté plainte auprès de l'ONU",
+   "Affrontements avec les gendarmes (grenades, gaz lacrymogène) et interpellations, dont celle du chef coutumier Roland Sjabere",
+   "Un accord a ensuite réduit de 20 % la surface de panneaux et maintenu des chemins forestiers et layons de chasse"
+  ],
+  "src": "Radio-Canada (Espaces autochtones) ; Politis ; La 1ère ; France-Guyane ; L'Essentiel de l'Éco ; AFD ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "anglet-pignada",
+  "type": "arb",
+  "lat": 43.513,
+  "lng": -1.51,
+  "etage": "Commune",
+  "titre": "Cimetière dans la forêt du Pignada (Blancpignon, Anglet)",
+  "ou": "Anglet, Pyrénées-Atlantiques, France · position approximative",
+  "ouverte": false,
+  "statut": {
+   "t": "Défrichement commencé le 12 novembre 2026",
+   "j": null,
+   "unite": "Malgré l'opposition des habitants"
+  },
+  "faits": [
+   "Projet d'aménagement d'un cimetière à Blancpignon, dans la forêt du Pignada",
+   "Cette forêt avait déjà été frappée par un grand incendie en 2020",
+   "Défrichement d'une partie de la forêt à partir du 12 novembre 2026 : « pendant 48 heures on a entendu les arbres tomber »",
+   "15 novembre 2026 : environ 500 personnes mobilisées contre le projet"
+  ],
+  "src": "France 3 Nouvelle-Aquitaine (novembre 2026) ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "port-saint-pere-noyer",
+  "type": "arb",
+  "lat": 47.1335,
+  "lng": -1.7505,
+  "etage": "Commune",
+  "titre": "Le noyer de l'école de Port-Saint-Père",
+  "ou": "Port-Saint-Père, Loire-Atlantique, France · cour du restaurant scolaire",
+  "ouverte": false,
+  "statut": {
+   "t": "Arbre abattu (annoncé par le GNSA)",
+   "j": null,
+   "unite": "Remplacé par un préau photovoltaïque"
+  },
+  "faits": [
+   "La mairie a fait abattre le grand noyer de la cantine de l'école des Hirondelles pour installer un préau photovoltaïque",
+   "Selon les parents, c'était le seul îlot d'ombre des deux écoles de la commune ; leur pétition a dépassé 7 000 signatures",
+   "Environ 60 habitants ont manifesté devant la mairie le 21 septembre 2026",
+   "La mairie parle du seul emplacement techniquement possible et promet 4 arbres en compensation"
+  ],
+  "src": "Ouest-France ; site de la mairie de Port-Saint-Père ; pétition des parents ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "cra-nantes",
+  "type": "arb",
+  "lat": 47.2585,
+  "lng": -1.5165,
+  "etage": "État",
+  "titre": "Centre de rétention administrative (CRA) au champ de Manœuvres, Nantes",
+  "ou": "Nantes / Carquefou, Loire-Atlantique, France · position approximative",
+  "ouverte": false,
+  "statut": {
+   "t": "Permis de construire suspendu par la justice le 20 novembre 2026",
+   "j": null,
+   "unite": "Projet pas annulé : l'État annonce une évaluation environnementale complémentaire"
+  },
+  "faits": [
+   "Projet de l'État : un centre de rétention pour personnes étrangères sur 5 hectares, à côté de la maison d'arrêt de Nantes, à la limite de Carquefou",
+   "Le site comprend des bois et une zone humide qui alimente plusieurs ruisseaux ; une trentaine d'espèces protégées y vivent",
+   "Permis délivré le 18 août 2026 ; abattages dès septembre malgré les recours : une centaine d'arbres coupés, dont certains de plus de 70 ans",
+   "Habitants, élus et syndicalistes mobilisés depuis des mois ; dix personnes interpellées en septembre, six renvoyées en correctionnelle",
+   "20 novembre 2026 : le tribunal administratif suspend le permis et l'autorisation environnementale, faute d'étude d'impact suffisante"
+  ],
+  "src": "Reporterre (23 novembre 2026) ; France 3 Pays de la Loire ; Mediacités ; GNSA",
+  "pour": 0,
+  "contre": 0,
+  "points": [],
+  "pays": "France"
+ },
+ {
+  "id": "megabassine-sainte-soline",
+  "type": "eau",
+  "etage": "État",
+  "titre": "Mégabassine de Sainte-Soline (Deux-Sèvres)",
+  "ou": "Sainte-Soline, Deux-Sèvres, France — position approximative",
+  "pays": "France",
+  "lat": 46.2433,
+  "lng": -0.0631,
+  "faits": [
+   "Réserve d'eau géante pour l'irrigation, portée par la Coop de l'eau, groupement d'environ 450 agriculteurs irrigants",
+   "Des tribunaux administratifs avaient suspendu l'exploitation de la réserve",
+   "2 octobre 2026 : le ministère de la Transition écologique accorde une dérogation « espèces protégées », malgré un avis très défavorable du Conseil national de la protection de la nature",
+   "Le remplissage dépend du débit de la Sèvre niortaise ; la préfecture des Deux-Sèvres reprend la main sur le dossier",
+   "29 novembre 2026 : convoi de tracteurs et de vélos de Bassines Non Merci vers la bassine pour dénoncer un nouveau passage en force"
+  ],
+  "src": "Reporterre ; franceinfo ; Bassines Non Merci ; La Relève et La Peste (30 novembre 2026)",
+  "statut": {
+   "j": null,
+   "t": "Remplissage ouvert par une dérogation du gouvernement (2 octobre 2026)",
+   "unite": "Mobilisation paysanne et citoyenne en cours"
+  },
+  "ouverte": false,
+  "pour": 0,
+  "contre": 0,
+  "points": []
+ }
+]

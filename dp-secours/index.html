@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DP — Décision du Peuple · copie de secours</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="leaflet.css">
+<style>
+:root{--fond:#f4f4f8;--encre:#1c1b33;--doux:#55527a;--ligne:#d9d6ea;--action:#3a3f9c;--rose:#b8324f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fond);color:var(--encre);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.5}
+.bandeau{background:#1c1b33;color:#f6eeff;padding:14px 18px}
+.bandeau b{color:#ffd6e2}
+.bandeau p{margin:4px 0;max-width:900px}
+main{max-width:1000px;margin:0 auto;padding:18px}
+h1{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:30px;margin:6px 0 2px}
+h2{font-family:Georgia,'Times New Roman',serif;font-weight:400;font-size:22px;margin:26px 0 10px}
+.doux{color:var(--doux);font-size:14px}
+#carte{height:420px;border-radius:12px;border:1px solid var(--ligne);margin:14px 0}
+.fiche{background:#fff;border:1px solid var(--ligne);border-radius:12px;padding:14px 16px;margin:10px 0}
+.fiche h3{margin:0 0 4px;font-size:17px}
+.fiche ul{margin:6px 0;padding-left:20px}
+.fiche details{margin-top:6px}
+.pastille{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.statut{font-weight:600;color:var(--rose)}
+table{width:100%;border-collapse:collapse;font-size:13px;background:#fff}
+th,td{border:1px solid var(--ligne);padding:5px 7px;text-align:left;vertical-align:top}
+.tableau{overflow-x:auto}
+.ok{color:#1d6b35;font-weight:600}.ko{color:#a8322a;font-weight:600}
+a{color:var(--action)}
+</style>
+</head>
+<body>
+<div class="bandeau" role="status">
+  <p><b>Copie de secours de DP — Décision du Peuple.</b> Si vous êtes ici, le site principal est peut-être momentanément indisponible.</p>
+  <p>Cette copie est hébergée ailleurs qu'Infomaniak, mise à jour automatiquement tant que tout va bien. <span id="maj"></span> On peut la consulter, pas voter : les votes reprennent dès le retour du site, et aucun vote déjà enregistré n'est perdu.</p>
+  <p><a href="https://labo.myceliens.eu/dp-essai/" style="color:#9fc0ff">Essayer le site principal ↗</a></p>
+</div>
+<main>
+  <h1>DP — Décision du Peuple</h1>
+  <p class="doux">La carte des grands projets imposés aux habitants, et les moyens de se faire entendre.</p>
+  <div id="carte" role="region" aria-label="Carte des projets"></div>
+
+  <h2>Les projets (<span id="nb">…</span>)</h2>
+  <div id="fiches"><p class="doux">Chargement…</p></div>
+
+  <h2>Le registre public des vérifications</h2>
+  <p class="doux">Chaque ligne contient le sceau de la précédente : modifier ou effacer une ligne casse la chaîne. Elle est recalculée ici, dans votre navigateur.</p>
+  <p id="controle" class="doux">…</p>
+  <div class="tableau"><table><thead><tr><th>n°</th><th>Quand</th><th>Action</th><th>Commune</th><th>Vérificateurs</th><th>Sceau</th></tr></thead><tbody id="registre"></tbody></table></div>
+</main>
+<script src="leaflet.js"></script>
+<script>
+(function(){
+  var TYPES={eol:['Éolien industriel','#3f6e8c'],sol:['Solaire au sol','#b58a00'],dc:['Datacenter','#6b4c9a'],route:['Grand chantier routier','#8a5a2b'],ant:['Antenne 5G','#a8322a'],cpt:['Compteurs communicants','#0f7c84'],arb:['Arbres et forêts','#2f7d3a'],eau:['Eau & mégabassines','#1f6fb5'],bet:['Bétonisation des terres','#8a5a2b'],park:['Parkings','#4a5a6a']};
+  function el(t,txt,cls){var x=document.createElement(t);if(txt!=null)x.textContent=txt;if(cls)x.className=cls;return x;}
+  function json(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
+  var carte=null;
+  try{
+    carte=L.map('carte',{scrollWheelZoom:false}).setView([48.5,4.5],5);
+    L.tileLayer('https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© OpenStreetMap'}).addTo(carte);
+  }catch(e){document.getElementById('carte').textContent='Carte indisponible.';}
+
+  json('etat.json').then(function(e){document.getElementById('maj').textContent='Dernière copie : '+e.copie_du+'.';}).catch(function(){});
+
+  json('projets.json').then(function(P){
+    document.getElementById('nb').textContent=P.length;
+    var box=document.getElementById('fiches');box.textContent='';
+    P.forEach(function(p){
+      var t=TYPES[p.type]||[p.type,'#55527a'];
+      var f=el('article',null,'fiche');f.id=p.id;
+      var h=el('h3');var d=el('span',null,'pastille');d.style.background=t[1];h.appendChild(d);h.appendChild(document.createTextNode(p.titre));f.appendChild(h);
+      f.appendChild(el('div',t[0]+' · '+(p.ou||'')+(p.etage?' · étage '+p.etage:''),'doux'));
+      if(p.statut&&p.statut.t)f.appendChild(el('p',p.statut.t,'statut'));
+      if(p.statut&&p.statut.unite)f.appendChild(el('p',p.statut.unite));
+      if(p.faits&&p.faits.length){var u=el('ul');p.faits.forEach(function(x){u.appendChild(el('li',x));});f.appendChild(u);}
+      if(p.points&&p.points.length){var dt=el('details');dt.appendChild(el('summary','Que faire'));var u2=el('ul');p.points.forEach(function(x){u2.appendChild(el('li',x));});dt.appendChild(u2);f.appendChild(dt);}
+      if(p.lettre&&typeof p.lettre==='object'){var dl=el('details');dl.appendChild(el('summary','Modèle de lettre'));Object.keys(p.lettre).forEach(function(k){var v=p.lettre[k];if(typeof v==='string')dl.appendChild(el('p',v));else if(Array.isArray(v)){var ul=el('ul');v.forEach(function(x){ul.appendChild(el('li',String(x)));});dl.appendChild(ul);}});f.appendChild(dl);}
+      if(p.src)f.appendChild(el('p','Sources : '+p.src,'doux'));
+      box.appendChild(f);
+      if(carte&&typeof p.lat==='number'){
+        var m=L.circleMarker([p.lat,p.lng],{radius:8,color:'#fff',weight:2,fillColor:t[1],fillOpacity:.95}).addTo(carte);
+        m.bindTooltip(p.titre);m.on('click',function(){document.getElementById(p.id).scrollIntoView({behavior:'smooth'});});
+        if(p.trace&&p.trace.length)L.polyline(p.trace,{color:t[1],weight:4,opacity:.8}).addTo(carte);
+      }
+    });
+  }).catch(function(){document.getElementById('fiches').textContent='Copie des projets indisponible.';});
+
+  json('registre.json').then(function(j){
+    var R=j.registre||[],tb=document.getElementById('registre');
+    R.forEach(function(r){var tr=el('tr');[r.n,r.quand,r.action,r.commune,[r.v1,r.v2].filter(Boolean).join(' + '),String(r.sceau).slice(0,12)+'…'].forEach(function(v){tr.appendChild(el('td',String(v)));});tb.appendChild(tr);});
+    if(!R.length){var tr=el('tr');var td=el('td','Aucune vérification inscrite pour le moment.');td.colSpan=6;tr.appendChild(td);tb.appendChild(tr);}
+    var c=document.getElementById('controle');
+    if(!(window.crypto&&crypto.subtle)){c.textContent=R.length+' ligne(s). Contrôle impossible dans ce navigateur.';return;}
+    var prec='0'.repeat(64),i=0;
+    function hex(b){return Array.prototype.map.call(new Uint8Array(b),function(x){return('0'+x.toString(16)).slice(-2);}).join('');}
+    (function suite(){
+      if(i>=R.length){c.innerHTML='';c.appendChild(el('span','✓ Chaîne intacte',' ok'));c.appendChild(document.createTextNode(' : '+R.length+' ligne(s) recalculée(s).'));return;}
+      var r=R[i],brut=[prec,r.n,r.quand,r.action,r.ref,r.commune,r.v1,r.v2,r.detail].join('|');
+      crypto.subtle.digest('SHA-256',new TextEncoder().encode(brut)).then(function(h){
+        if(Number(r.n)!==i+1||r.precedent!==prec||hex(h)!==r.sceau){c.innerHTML='';c.appendChild(el('span','✗ Chaîne cassée à la ligne '+(i+1),'ko'));return;}
+        prec=r.sceau;i++;suite();
+      });
+    })();
+  }).catch(function(){document.getElementById('controle').textContent='Copie du registre indisponible.';});
+})();
+</script>
+</body>
+</html>

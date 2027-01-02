@@ -1,0 +1,40 @@
+{
+ "name": "Le Studio – La Centrale",
+ "short_name": "Studio LC",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#16150f",
+ "theme_color": "#16150f",
+ "icons": [
+  {
+   "src": "../logo/studio-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icone.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ],
+ "share_target": {
+  "action": "./partage",
+  "method": "POST",
+  "enctype": "multipart/form-data",
+  "params": {
+   "title": "title",
+   "text": "text",
+   "url": "lien",
+   "files": [
+    {
+     "name": "fichiers",
+     "accept": [
+      "image/*"
+     ]
+    }
+   ]
+  }
+ }
+}
